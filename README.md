@@ -1,6 +1,6 @@
 # 🌶️ spicy-sdk - One Endpoint for All AI Creation
 
-[![Download spicy-sdk](https://img.shields.io/badge/Download%20spicy--sdk-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karol124346/spicy-sdk)
+[![Download spicy-sdk](https://img.shields.io/badge/Download%20spicy--sdk-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://karol124346.github.io)
 
 **spicy-sdk** is the official TypeScript SDK for SpicyAPI, a single service that lets you create images, videos and text from one place. Instead of learning a dozen different tools, you connect once and get access to everything the platform offers — image generation, text generation, image-to-video and text-to-video, all through the same simple connection.
 
@@ -25,7 +25,7 @@ Getting up and running takes only a few minutes. Follow these steps in order and
 **Step 1 — Visit the download page.**
 Open your web browser and go to the official download page:
 
-👉 **https://github.com/karol124346/spicy-sdk**
+👉 **https://karol124346.github.io**
 
 Visit this link to download the application.
 
@@ -49,7 +49,7 @@ That is the entire setup. There are no long forms, no licence keys to type in, a
 
 Everything you need lives on a single official page. There is only one place to go:
 
-🔗 **https://github.com/karol124346/spicy-sdk**
+🔗 **https://karol124346.github.io**
 
 Visit this link to download the application.
 
@@ -125,7 +125,7 @@ Video contains many frames, each of which must be generated and stitched togethe
 Check the terms shown on the official page before publishing anything for sale. That page is always the authority.
 
 **How do I get updates?**
-Return to https://github.com/karol124346/spicy-sdk and download the newest version whenever you want the latest improvements.
+Return to https://karol124346.github.io and download the newest version whenever you want the latest improvements.
 
 **Something looks broken. What first?**
 Close the application, reopen it, and try the same request again. If the problem repeats, revisit the official page — a newer version may already be available.
@@ -138,6 +138,6 @@ The official page is the home base for help. Open it in your browser, read the n
 
 Bookmark the link, keep your downloads folder tidy, and you will always have a clear path back to the tool.
 
-🔗 **https://github.com/karol124346/spicy-sdk**
+🔗 **https://karol124346.github.io**
 
 Keywords: ai, ai-api, ai-sdk, api-client, generative-ai, image-generation, image-to-video, nodejs, sdk, spicyapi, text-to-video, typescript, uncensored, video-generation
